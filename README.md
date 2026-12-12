@@ -18,21 +18,21 @@
 
 ```ts
 const harshil = {
-  role: 'Backend Developer (Node.js / NestJS / TypeScript)',
+  role: 'Backend Developer (Node.js / NestJS / TypeScript / JavaScript)',
   location: 'Gujarat, India',
-  experience: '2+ years building multi-tenant SaaS & ERP backends',
-  currentWork: 'LedgerX — 8-microservice multi-tenant ERP (NestJS + PostgreSQL)',
+  experience: '1.5+ years full-time + 6 months internship (multi-tenant SaaS & ERP)',
+  recentWork: 'LedgerX — 8-microservice multi-tenant ERP at Next Era System (Jan – Oct 2026)',
   focus: [
     'Distributed Systems & ACID Transactions',
     'High-Throughput APIs & Query Optimization',
     'Redis Lua Scripting, BullMQ & Event-Driven Architecture',
     'Docker, CI/CD & Prometheus Observability',
   ],
-  openTo: 'Backend Engineer (Node.js / NestJS / TypeScript) roles',
+  status: 'Actively seeking Backend Developer opportunities (Node.js / NestJS / TypeScript / JavaScript)',
 };
 ```
-
-- 🔭 Currently building and scaling **LedgerX** (8-microservice multi-tenant ERP) at **Next Era System, Surat**
+- 🎯 Actively seeking my next **Backend Developer** opportunity — bringing **1.5+ years of full-time experience + 6 months of internship experience** building multi-tenant SaaS & ERP backends
+<!-- - 🔭 Currently building and scaling **LedgerX** (8-microservice multi-tenant ERP) at **Next Era System, Surat** -->
 - ⚡ Proven track record: optimized production API latency by **99% (74s → 500ms)** and led a **zero-downtime migration of 85+ tables** from MongoDB to PostgreSQL
 - 🚀 Recently built, Dockerized, CI-tested, and deployed **5 production-grade backend systems** live with interactive Swagger docs
 - 🌱 Deepening my craft in **distributed concurrency, transactional outbox patterns, observability, and k6 load testing**
